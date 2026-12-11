@@ -1,0 +1,26 @@
+[project]
+name = "flight-slot-rationing"
+version = "0.1.0"
+description = "Team 13 - Flight Scheduling and Resource Allocation System (E1-E4 engine servers)"
+requires-python = "==3.12.*"
+dependencies = [
+    "fastapi>=0.115,<0.116",
+    "uvicorn>=0.32,<0.33",
+    "pydantic>=2.9,<3",
+    "httpx>=0.27,<0.28",
+    "ortools>=9.11,<10",
+    "scipy>=1.14,<2",
+    "numpy>=2.0,<3",
+    "pyjwt>=2.9,<3",
+    "bcrypt>=4.2,<5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3,<9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

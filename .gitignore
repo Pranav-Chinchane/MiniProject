@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Local database
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Project documents and course material (kept out of the repo)
+documents/
+*.docx
+*.pptx
+*.mp4
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
